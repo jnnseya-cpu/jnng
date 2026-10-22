@@ -15,6 +15,354 @@ import type { Article } from "@/types/content";
  */
 export const articles: Article[] = [
   {
+    slug: "bitripay-payment-rail",
+    date: "2026-10-22",
+    category: { en: "Payments", fr: "Paiements" },
+    title: {
+      en: "BitriPay: one compliance-first rail for mobile money and diaspora",
+      fr: "BitriPay : un rail conformité d'abord pour le mobile money",
+    },
+    excerpt: {
+      en: "Most wallets bolt on compliance after the first regulatory letter. BitriPay was built to central-bank standard from day one — and every venture settles on it.",
+      fr: "La plupart des portefeuilles ajoutent la conformité après coup. BitriPay a été bâti au standard banque centrale dès le premier jour — et chaque venture y règle.",
+    },
+    body: {
+      en: [
+        "Africa's diaspora corridors leak value at every hop. Opaque fees, slow settlement and a compliance burden few want to carry have left the market to informal channels and legacy remitters charging rent on inertia. The money moves, eventually — but a share of it evaporates in the gaps between banks, agents and borders.",
+        "BitriPay closes those gaps with a single idea executed properly: a compliance-first rail, purpose-built for DRC mobile money and the London–Kinshasa corridor, with a double-entry ledger at its core. That is the unique selling point and it is deceptively hard to copy. Anyone can ship a wallet interface in a weekend. Almost nobody does the regulatory and ledger work first, because it is slow, unglamorous and expensive — which is exactly why it is a moat. A rail engineered to central-bank standard from day one does not have to be torn up after the first letter from a regulator.",
+        "The second selling point is the network effect. BitriPay is the circulatory system of the whole group: every venture that touches money settles through it. 3JN Travel bookings, Tunakula CD orders, TicketRoyality gate sales, VIBR creator payouts, RakaPay transport revenue and AlphaAfrican Wealth allocations all ride the same infrastructure. Each launch compounds transaction volume on a rail the group owns outright, while competitors integrate someone else's rail and pay rent on it forever.",
+        "It also connects the methods people actually use — banks, mobile money, cards and digital wallets across Africa and the diaspora — rather than forcing a card-first model onto a mobile-money market. And it pairs naturally with KODA, which verifies an individual mobile money payment in seconds, so a merchant gets both confirmation at the counter and settlement on the rail.",
+        "For a buyer, the benefit is simple: provenance is not a feature, it is the licence to operate. A payment you cannot reconcile is a liability; a payment on a double-entry ledger built for your regulator is an asset. BitriPay sells the thing that is hardest to retrofit and most costly to get wrong.",
+      ],
+      fr: [
+        "Les corridors de la diaspora africaine perdent de la valeur à chaque étape. Frais opaques, règlements lents et un fardeau de conformité que peu veulent porter ont laissé le marché aux canaux informels et aux transféreurs historiques qui font payer un loyer sur l'inertie. L'argent circule, finalement — mais une part s'évapore dans les interstices entre banques, agents et frontières.",
+        "BitriPay comble ces interstices avec une seule idée bien exécutée : un rail conformité d'abord, conçu pour le mobile money de la RDC et le corridor Londres–Kinshasa, avec un grand livre en partie double au cœur. C'est l'argument unique et il est trompeusement difficile à copier. N'importe qui peut livrer une interface de portefeuille en un week-end. Presque personne ne fait d'abord le travail réglementaire et comptable, parce qu'il est lent, peu spectaculaire et coûteux — ce qui en fait précisément une barrière. Un rail bâti au standard banque centrale dès le premier jour n'a pas à être démoli après la première lettre du régulateur.",
+        "Le deuxième argument est l'effet de réseau. BitriPay est le système circulatoire de tout le groupe : chaque venture qui touche l'argent y règle. Réservations 3JN Travel, commandes Tunakula CD, entrées TicketRoyality, paiements créateurs VIBR, revenus de transport RakaPay et allocations AlphaAfrican Wealth roulent tous sur la même infrastructure. Chaque lancement fait croître le volume sur un rail que le groupe possède en propre, tandis que les concurrents intègrent le rail d'un autre et lui paient un loyer pour toujours.",
+        "Il connecte aussi les moyens que les gens utilisent réellement — banques, mobile money, cartes et portefeuilles numériques à travers l'Afrique et la diaspora — plutôt que d'imposer un modèle carte d'abord à un marché mobile money. Et il se marie naturellement avec KODA, qui vérifie un paiement mobile money individuel en secondes : le commerçant obtient à la fois la confirmation au comptoir et le règlement sur le rail.",
+        "Pour un acheteur, le bénéfice est simple : la provenance n'est pas une fonctionnalité, c'est la licence d'exploitation. Un paiement que vous ne pouvez pas réconcilier est un passif ; un paiement sur un grand livre en partie double conçu pour votre régulateur est un actif. BitriPay vend ce qui est le plus difficile à rattraper après coup et le plus coûteux à rater.",
+      ],
+    },
+    keywords: [
+      "mobile money payment infrastructure", "DRC payments", "diaspora remittance", "London Kinshasa corridor",
+      "compliance-first fintech Africa", "double-entry ledger", "BitriPay", "African payment rail",
+    ],
+    relatedPlatformSlugs: ["bitripay", "koda", "3jn-travel"],
+    author: "group",
+    faq: [
+      {
+        q: { en: "What makes BitriPay different from a remittance app?", fr: "Qu'est-ce qui distingue BitriPay d'une application de transfert ?" },
+        a: {
+          en: "BitriPay is a compliance-first payment rail, not a wallet skin. It is built around a double-entry ledger and engineered to central-bank standard from day one, for DRC mobile money and the London–Kinshasa corridor. Most apps add compliance after their first regulatory letter; BitriPay started there, which is the part competitors cannot copy in a weekend.",
+          fr: "BitriPay est un rail de paiement conformité d'abord, pas une surcouche de portefeuille. Il est bâti autour d'un grand livre en partie double et conçu au standard banque centrale dès le premier jour, pour le mobile money de la RDC et le corridor Londres–Kinshasa. La plupart des applications ajoutent la conformité après leur première lettre du régulateur ; BitriPay a commencé par là, et c'est ce que les concurrents ne peuvent pas copier en un week-end.",
+        },
+      },
+      {
+        q: { en: "Which payment methods does BitriPay connect?", fr: "Quels moyens de paiement BitriPay connecte-t-il ?" },
+        a: {
+          en: "Banks, mobile money, cards and digital wallets across Africa and the diaspora. It is designed for a mobile-money-first market rather than forcing a card-first model onto it, and it pairs with KODA for instant verification of individual mobile money payments.",
+          fr: "Banques, mobile money, cartes et portefeuilles numériques à travers l'Afrique et la diaspora. Il est conçu pour un marché mobile money d'abord plutôt que de lui imposer un modèle carte d'abord, et il s'associe à KODA pour la vérification instantanée des paiements mobile money individuels.",
+        },
+      },
+      {
+        q: { en: "Why does every Groupe Nseya venture settle on BitriPay?", fr: "Pourquoi chaque venture du Groupe Nseya règle-t-elle sur BitriPay ?" },
+        a: {
+          en: "Because a rail the group owns compounds value with every launch. 3JN Travel, Tunakula CD, TicketRoyality, VIBR, RakaPay and AlphaAfrican Wealth all settle on the same infrastructure, so transaction volume accrues to an asset the group controls rather than to a third party charging rent.",
+          fr: "Parce qu'un rail que le groupe possède fait croître la valeur à chaque lancement. 3JN Travel, Tunakula CD, TicketRoyality, VIBR, RakaPay et AlphaAfrican Wealth règlent tous sur la même infrastructure : le volume de transactions s'accumule sur un actif que le groupe contrôle plutôt que chez un tiers qui facture un loyer.",
+        },
+      },
+    ],
+  },
+  {
+    slug: "acu-usage-based-billing",
+    date: "2026-10-21",
+    category: { en: "Pricing", fr: "Tarification" },
+    title: {
+      en: "ACU billing: pay for the intelligence you use, not the seats",
+      fr: "Facturation ACU : payez l'intelligence utilisée, pas les sièges",
+    },
+    excerpt: {
+      en: "Seat licences punish you for growing your team. ACU billing charges for intelligence consumed, so cost tracks value — you land small and expand automatically.",
+      fr: "Les licences par siège punissent la croissance des équipes. La facturation ACU facture l'intelligence consommée : le coût suit la valeur, pas les sièges.",
+    },
+    body: {
+      en: [
+        "The per-seat licence is the default pricing model of modern software, and it is quietly misaligned with everyone it touches. You pay for a head whether or not that person logs in. Growing your team raises your bill before it raises your output. Finance negotiates seat counts instead of outcomes, and half the licences become shelfware. The model made sense when software was a tool a person opened; it makes no sense when software is an agent that does work.",
+        "ACU billing is the group's answer, and the unique selling point is a single sentence: revenue scales with intelligence consumed, not seats occupied. You are billed for the work the system actually does — the analyses run, the documents drafted, the decisions supported — so cost tracks value instead of headcount. You land small on a real problem and expand automatically as the system earns more of your work, with no renegotiation and no shelfware.",
+        "It is not a pricing experiment bolted onto one product. Every AI-native platform in the portfolio inherits the same meter. VERYX, StudYear, MarketWar OS, LegAI, JESSIE-OS and TradeNerve AI never had to invent a pricing model; they were born on one. That consistency matters to a buyer running several of them: one mental model, one way to forecast spend, one way to see exactly what intelligence is costing across the stack.",
+        "For the vendor it aligns incentives in the only direction that is honest: we make more when the software does more useful work for you, not when your headcount grows. For the buyer it removes the oldest friction in enterprise software — paying in advance for capacity you hope to use. A pilot does not require a seat-count argument; it requires a problem worth solving, and the meter does the rest.",
+        "Pricing, in this portfolio, is treated as infrastructure rather than an afterthought — the same way BitriPay treats settlement and VERYX treats the audit trail. Get the meter right once, and every venture inherits a commercial model that grows with the customer instead of fighting them.",
+      ],
+      fr: [
+        "La licence par siège est le modèle de prix par défaut du logiciel moderne, et elle est discrètement désalignée avec tous ceux qu'elle touche. Vous payez pour une tête, que cette personne se connecte ou non. Agrandir l'équipe augmente la facture avant d'augmenter la production. Les finances négocient des nombres de sièges plutôt que des résultats, et la moitié des licences deviennent inutilisées. Le modèle avait du sens quand le logiciel était un outil qu'une personne ouvrait ; il n'en a plus quand le logiciel est un agent qui fait le travail.",
+        "La facturation ACU est la réponse du groupe, et l'argument unique tient en une phrase : le revenu croît avec l'intelligence consommée, pas avec les sièges occupés. Vous êtes facturé pour le travail que le système effectue réellement — les analyses lancées, les documents rédigés, les décisions soutenues — de sorte que le coût suit la valeur et non les effectifs. Vous entrez petit sur un vrai problème et vous vous étendez automatiquement à mesure que le système gagne une plus grande part de votre travail, sans renégociation et sans licences dormantes.",
+        "Ce n'est pas une expérience tarifaire greffée sur un seul produit. Chaque plateforme native IA du portefeuille hérite du même compteur. VERYX, StudYear, MarketWar OS, LegAI, JESSIE-OS et TradeNerve AI n'ont jamais eu à inventer un modèle de prix ; ils sont nés avec. Cette cohérence compte pour un acheteur qui en utilise plusieurs : un seul modèle mental, une seule façon de prévoir la dépense, une seule façon de voir exactement ce que l'intelligence coûte sur toute la pile.",
+        "Pour le fournisseur, cela aligne les incitations dans la seule direction honnête : nous gagnons davantage quand le logiciel fait plus de travail utile pour vous, pas quand vos effectifs augmentent. Pour l'acheteur, cela supprime la plus vieille friction du logiciel d'entreprise — payer d'avance une capacité qu'on espère utiliser. Un pilote n'exige pas un argument sur le nombre de sièges ; il exige un problème qui vaut la peine d'être résolu, et le compteur fait le reste.",
+        "La tarification, dans ce portefeuille, est traitée comme une infrastructure et non comme une réflexion après coup — de la même manière que BitriPay traite le règlement et que VERYX traite la piste d'audit. Réglez le compteur une fois, et chaque venture hérite d'un modèle commercial qui grandit avec le client au lieu de le combattre.",
+      ],
+    },
+    keywords: [
+      "usage-based pricing", "AI billing", "consumption pricing SaaS", "pay as you go AI",
+      "seat licence alternative", "ACU billing", "AI pricing model", "land and expand",
+    ],
+    relatedPlatformSlugs: ["veryx", "marketwar", "studyear"],
+    author: "group",
+    faq: [
+      {
+        q: { en: "What is ACU billing?", fr: "Qu'est-ce que la facturation ACU ?" },
+        a: {
+          en: "ACU billing is a usage-based pricing model where you pay for the intelligence the software actually consumes — the work it does — rather than for a fixed number of user seats. Cost rises with value delivered, not with headcount, so you land small and expand automatically as the system takes on more of your work.",
+          fr: "La facturation ACU est un modèle de tarification à l'usage où vous payez pour l'intelligence que le logiciel consomme réellement — le travail qu'il effectue — plutôt que pour un nombre fixe de sièges. Le coût augmente avec la valeur livrée, pas avec les effectifs : vous entrez petit et vous vous étendez automatiquement à mesure que le système prend en charge une plus grande part de votre travail.",
+        },
+      },
+      {
+        q: { en: "How is it different from per-seat SaaS pricing?", fr: "En quoi diffère-t-elle de la tarification SaaS par siège ?" },
+        a: {
+          en: "Per-seat pricing bills you for people whether or not they use the product, and penalises you for growing your team. ACU billing bills for work done, so there is no shelfware and no renegotiation to expand — the meter simply reflects the value the system is delivering.",
+          fr: "La tarification par siège vous facture des personnes qu'elles utilisent le produit ou non, et vous pénalise quand votre équipe grandit. La facturation ACU facture le travail effectué : pas de licences dormantes ni de renégociation pour s'étendre — le compteur reflète simplement la valeur que le système délivre.",
+        },
+      },
+      {
+        q: { en: "Which products use ACU billing?", fr: "Quels produits utilisent la facturation ACU ?" },
+        a: {
+          en: "Every AI-native platform in the portfolio inherits the same meter — including VERYX, StudYear, MarketWar OS, LegAI, JESSIE-OS and TradeNerve AI — so a buyer running several of them forecasts and compares spend with one consistent model.",
+          fr: "Chaque plateforme native IA du portefeuille hérite du même compteur — dont VERYX, StudYear, MarketWar OS, LegAI, JESSIE-OS et TradeNerve AI — de sorte qu'un acheteur qui en utilise plusieurs prévoit et compare la dépense avec un seul modèle cohérent.",
+        },
+      },
+    ],
+  },
+  {
+    slug: "whatsapp-native-commerce",
+    date: "2026-10-20",
+    category: { en: "Commerce", fr: "Commerce" },
+    title: {
+      en: "Sell inside WhatsApp: commerce with no app and no card",
+      fr: "Vendre dans WhatsApp : le commerce sans application ni carte",
+    },
+    excerpt: {
+      en: "Asking a customer to download an app is the most expensive sentence in commerce. NZELA-OS puts ordering, dispatch and settlement inside the chat they already use.",
+      fr: "Demander à un client de télécharger une application est la phrase la plus chère du commerce. NZELA-OS met commande, dispatch et règlement dans le chat déjà utilisé.",
+    },
+    body: {
+      en: [
+        "“Download our app” is the most expensive sentence in commerce. Every word of it costs a share of the customers who were ready to buy: the install, the sign-up, the data it burns, the card it demands. In markets built on WhatsApp, mobile money and tight data budgets, that sentence does not merely underperform — it stops the sale before it starts.",
+        "NZELA-OS deletes the sentence. It runs the entire commerce experience — ordering, upsell, dispatch, vendor management and settlement — inside WhatsApp, the conversation the customer is already in every day. There is nothing to download, no account to create, no card to enter. The unique selling point is that the storefront lives where the customer already lives, and the AI agents behind the thread do the work a shop floor and a call centre used to do.",
+        "This is not a chatbot bolted onto a catalogue. NZELA-OS is engineered around WhatsApp message economics as a first-class constraint, building on everything Tunakula CD proved about food commerce in Kinshasa. Payment is handled the way the market actually pays: mobile money, verified in seconds by KODA and settled on the BitriPay rail. The customer confirms an order in a chat and the money moves on infrastructure the group owns end to end.",
+        "The moat is the part competitors discover too late. A business that launches on app-store distribution and card checkout cannot retrofit conversation-native ordering without rebuilding; and a business that ignores per-conversation pricing finds its unit economics broken after launch, not before. NZELA-OS treated that pricing as an engineering input from the start, which is why it can run at the volumes a city actually generates.",
+        "For a vendor the pitch is blunt: every step you remove between wanting and buying is revenue you keep. Meeting customers inside WhatsApp removes the biggest step of all. The same conversational pattern extends across the portfolio wherever a download is a barrier — the agent is the storefront, not a feature bolted beside it.",
+      ],
+      fr: [
+        "« Téléchargez notre application » est la phrase la plus chère du commerce. Chacun de ses mots coûte une part des clients qui étaient prêts à acheter : l'installation, l'inscription, la data qu'elle brûle, la carte qu'elle exige. Dans les marchés bâtis sur WhatsApp, le mobile money et des budgets data serrés, cette phrase ne sous-performe pas simplement — elle arrête la vente avant qu'elle ne commence.",
+        "NZELA-OS supprime la phrase. Il fait tourner toute l'expérience de commerce — commande, vente additionnelle, dispatch, gestion des vendeurs et règlement — à l'intérieur de WhatsApp, la conversation où le client se trouve déjà chaque jour. Rien à télécharger, aucun compte à créer, aucune carte à saisir. L'argument unique, c'est que la vitrine vit là où le client vit déjà, et les agents IA derrière le fil font le travail qu'assuraient autrefois une surface de vente et un centre d'appels.",
+        "Ce n'est pas un chatbot greffé sur un catalogue. NZELA-OS est conçu autour de l'économie des messages WhatsApp comme contrainte de premier ordre, en s'appuyant sur tout ce que Tunakula CD a prouvé du commerce alimentaire à Kinshasa. Le paiement est géré comme le marché paie réellement : mobile money, vérifié en secondes par KODA et réglé sur le rail BitriPay. Le client confirme une commande dans un chat et l'argent circule sur une infrastructure que le groupe possède de bout en bout.",
+        "La barrière, c'est la partie que les concurrents découvrent trop tard. Une entreprise qui se lance sur la distribution par app store et le paiement par carte ne peut pas se doter après coup de la commande native en conversation sans tout reconstruire ; et une entreprise qui ignore la tarification par conversation voit son économie unitaire cassée après le lancement, pas avant. NZELA-OS a traité cette tarification comme une donnée d'ingénierie dès le départ, et c'est pourquoi il peut tourner aux volumes qu'une ville génère réellement.",
+        "Pour un vendeur, l'argument est brut : chaque étape que vous retirez entre vouloir et acheter est du revenu que vous gardez. Rejoindre les clients dans WhatsApp retire la plus grande étape de toutes. Le même schéma conversationnel s'étend à travers le portefeuille partout où un téléchargement est une barrière — l'agent est la vitrine, pas une option posée à côté.",
+      ],
+    },
+    keywords: [
+      "WhatsApp commerce", "conversational commerce Africa", "no-app ordering", "WhatsApp ordering system",
+      "mobile money checkout", "chat commerce", "WhatsApp business", "NZELA-OS",
+    ],
+    relatedPlatformSlugs: ["nzela-os", "tunakula-cd", "koda"],
+    author: "group",
+    faq: [
+      {
+        q: { en: "Do customers need to download an app to order?", fr: "Les clients doivent-ils télécharger une application pour commander ?" },
+        a: {
+          en: "No. NZELA-OS runs ordering, dispatch and settlement entirely inside WhatsApp — the conversation customers already use every day. There is no app to install, no account to create and no card required, which removes the single biggest drop-off point in commerce.",
+          fr: "Non. NZELA-OS fait tourner commande, dispatch et règlement entièrement dans WhatsApp — la conversation que les clients utilisent déjà chaque jour. Aucune application à installer, aucun compte à créer et aucune carte requise, ce qui supprime le plus grand point d'abandon du commerce.",
+        },
+      },
+      {
+        q: { en: "How are payments handled without a card?", fr: "Comment les paiements sont-ils gérés sans carte ?" },
+        a: {
+          en: "The way the market actually pays: mobile money. A payment is verified in seconds by KODA and settled on the BitriPay rail, so the merchant gets confirmation in the chat and settlement on infrastructure the group owns end to end.",
+          fr: "Comme le marché paie réellement : le mobile money. Un paiement est vérifié en secondes par KODA et réglé sur le rail BitriPay, de sorte que le commerçant obtient la confirmation dans le chat et le règlement sur une infrastructure que le groupe possède de bout en bout.",
+        },
+      },
+      {
+        q: { en: "Why is WhatsApp-native commerce cheaper to run than an app?", fr: "Pourquoi le commerce natif WhatsApp coûte-t-il moins cher qu'une application ?" },
+        a: {
+          en: "Because it removes install and sign-up friction and because NZELA-OS engineers WhatsApp message economics in from the start. Competitors who ignore per-conversation pricing find their unit economics broken only after launch; NZELA-OS treated it as a design input, building on what Tunakula CD proved in Kinshasa.",
+          fr: "Parce qu'il supprime la friction d'installation et d'inscription et parce que NZELA-OS intègre l'économie des messages WhatsApp dès le départ. Les concurrents qui ignorent la tarification par conversation voient leur économie unitaire cassée seulement après le lancement ; NZELA-OS en a fait une donnée de conception, en s'appuyant sur ce que Tunakula CD a prouvé à Kinshasa.",
+        },
+      },
+    ],
+  },
+  {
+    slug: "voice-first-african-languages",
+    date: "2026-10-19",
+    category: { en: "AI", fr: "IA" },
+    title: {
+      en: "Voice-first AI in five African languages, no literacy needed",
+      fr: "Une IA vocale en cinq langues africaines, sans savoir lire",
+    },
+    excerpt: {
+      en: "Every national digital service assumes you can read and type in a colonial language. Congo Voice AI answers by voice in five languages — speak, and it responds.",
+      fr: "Chaque service numérique suppose qu'on sait lire et taper dans une langue coloniale. Congo Voice AI répond à la voix en cinq langues — parlez, et il répond.",
+    },
+    body: {
+      en: [
+        "Almost every national digital service is built for a citizen who can read, type and operate an interface in a colonial language. That single assumption quietly excludes a very large share of the population from the three services that most change a life: health information, agricultural guidance and education. The technology works perfectly — for the people who were never the problem.",
+        "Congo Voice AI removes the assumption instead of working around it. It is a voice-first national AI infrastructure that answers in the citizen's own language — French, Lingala, Swahili, Kikongo and Tshiluba — with no text, no app and no literacy prerequisite. You speak, and the service responds. The unique selling point is not a feature list; it is reach. A voice interface in someone's first language is accessible to people no screen-and-keyboard product can serve at all.",
+        "The moat sits underneath, where it is hardest to see and hardest to copy. Dialect coverage, code-switching between languages mid-sentence, and low-resource speech modelling for Congolese languages are not things a global vendor can arrive and replicate; that work has to be built from inside the country, with the data and the speakers that only exist there. It is slow to build and, once built, very difficult to catch.",
+        "Because the interface is voice, the same approach extends across the portfolio wherever literacy or a screen is the barrier. StudYear can tutor and assess a learner who cannot yet read fluently; HEALTH360 RDC can carry health guidance to a patient who would never open an app. The voice layer is infrastructure other services stand on, not a standalone novelty.",
+        "For a government or an institution the pitch is plain: a service that half your citizens cannot use is not a digital service, it is a digital barrier. Serving people in their own language, by voice, is treated here as core infrastructure rather than a translation added at the end — which is why a formal French-language proposal with a twelve-month full-language deployment commitment has been put in front of the relevant national bodies.",
+      ],
+      fr: [
+        "Presque chaque service numérique national est bâti pour un citoyen capable de lire, taper et manier une interface dans une langue coloniale. Cette seule hypothèse exclut discrètement une très grande part de la population des trois services qui changent le plus une vie : l'information de santé, le conseil agricole et l'éducation. La technologie fonctionne parfaitement — pour les gens qui n'ont jamais été le problème.",
+        "Congo Voice AI supprime l'hypothèse au lieu de la contourner. C'est une infrastructure nationale d'IA vocale qui répond dans la langue du citoyen — français, lingala, swahili, kikongo et tshiluba — sans texte, sans application et sans prérequis de lecture. Vous parlez, et le service répond. L'argument unique n'est pas une liste de fonctionnalités ; c'est la portée. Une interface vocale dans la langue maternelle de quelqu'un est accessible à des personnes qu'aucun produit à écran et clavier ne peut servir du tout.",
+        "La barrière se trouve en dessous, là où elle est la plus difficile à voir et à copier. La couverture des dialectes, l'alternance de langues en milieu de phrase et la modélisation vocale pour les langues congolaises à faibles ressources ne sont pas des choses qu'un fournisseur mondial peut répliquer en arrivant ; ce travail doit être construit de l'intérieur du pays, avec les données et les locuteurs qui n'existent que là. Il est lent à bâtir et, une fois bâti, très difficile à rattraper.",
+        "Parce que l'interface est vocale, la même approche s'étend à travers le portefeuille partout où la lecture ou un écran est la barrière. StudYear peut enseigner et évaluer un apprenant qui ne lit pas encore couramment ; HEALTH360 RDC peut porter un conseil de santé à un patient qui n'ouvrirait jamais une application. La couche vocale est une infrastructure sur laquelle d'autres services s'appuient, pas une nouveauté isolée.",
+        "Pour un gouvernement ou une institution, l'argument est net : un service que la moitié de vos citoyens ne peuvent pas utiliser n'est pas un service numérique, c'est une barrière numérique. Servir les gens dans leur propre langue, à la voix, est traité ici comme une infrastructure de base et non comme une traduction ajoutée à la fin — c'est pourquoi une proposition formelle en français, avec un engagement de déploiement complet des langues sur douze mois, a été présentée aux organismes nationaux concernés.",
+      ],
+    },
+    keywords: [
+      "voice AI Africa", "Lingala Swahili voice assistant", "low-resource speech", "multilingual voice AI",
+      "no-literacy digital services", "Congolese languages AI", "voice-first government services", "Congo Voice AI",
+    ],
+    relatedPlatformSlugs: ["congo-voice-ai", "studyear", "health360-rdc"],
+    author: "group",
+    faq: [
+      {
+        q: { en: "Which languages does Congo Voice AI support?", fr: "Quelles langues Congo Voice AI prend-il en charge ?" },
+        a: {
+          en: "French, Lingala, Swahili, Kikongo and Tshiluba — delivered by voice, so a citizen can reach health, agriculture, education and public services in their own language without reading or typing.",
+          fr: "Le français, le lingala, le swahili, le kikongo et le tshiluba — livrés à la voix, de sorte qu'un citoyen peut atteindre la santé, l'agriculture, l'éducation et les services publics dans sa propre langue sans lire ni taper.",
+        },
+      },
+      {
+        q: { en: "Does the user need an app or to be able to read?", fr: "L'utilisateur a-t-il besoin d'une application ou de savoir lire ?" },
+        a: {
+          en: "No to both. Congo Voice AI is voice-first with no text, no app and no literacy prerequisite. The citizen speaks and the service responds, which makes it reachable by people no screen-and-keyboard product can serve.",
+          fr: "Non aux deux. Congo Voice AI est vocal d'abord, sans texte, sans application et sans prérequis de lecture. Le citoyen parle et le service répond, ce qui le rend accessible à des personnes qu'aucun produit à écran et clavier ne peut servir.",
+        },
+      },
+      {
+        q: { en: "Why can't a global vendor just copy it?", fr: "Pourquoi un fournisseur mondial ne peut-il pas simplement le copier ?" },
+        a: {
+          en: "Because the hard part is underneath: dialect coverage, mid-sentence code-switching and low-resource speech modelling for Congolese languages. That has to be built from inside the country with local data and speakers, so it cannot be dropped in from outside.",
+          fr: "Parce que la partie difficile est en dessous : couverture des dialectes, alternance de langues en milieu de phrase et modélisation vocale pour les langues congolaises à faibles ressources. Cela doit être construit de l'intérieur du pays avec des données et des locuteurs locaux, et ne peut donc pas être importé de l'extérieur.",
+        },
+      },
+    ],
+  },
+  {
+    slug: "television-distribution-engine",
+    date: "2026-10-18",
+    category: { en: "Distribution", fr: "Distribution" },
+    title: {
+      en: "Customer acquisition on national TV, with editorial integrity",
+      fr: "Acquisition clients à la TV nationale, avec intégrité éditoriale",
+    },
+    excerpt: {
+      en: "Paid ads rent attention; a credible show earns it. Nseya X-Execute turns a national TV programme into the portfolio's most trusted acquisition channel.",
+      fr: "La pub paie l'attention ; une émission crédible la gagne. Nseya X-Execute fait d'un programme TV national le canal d'acquisition le plus crédible du portefeuille.",
+    },
+    body: {
+      en: [
+        "Paid acquisition rents attention by the impression, and the rent goes up every year. You buy a click, the click forgets you, and trust never came with the transaction. For a portfolio launching platform after platform, renting attention one campaign at a time is a tax that compounds in the wrong direction.",
+        "Nseya X-Execute is the alternative: a televised, AI-powered entrepreneurship platform where contestants build real ventures on real infrastructure, live, in front of a national audience. It is three things at once — a media property, a talent pipeline and a distribution channel for the entire portfolio. The unique selling point is the kind of attention it produces. A credible programme does not rent attention; it earns it, and earned attention carries trust that a banner never will.",
+        "That credibility is engineered, not hoped for. Seven editorial red lines protect the programme from sponsor and external influence, and they are treated as the asset rather than as decoration — because a competition that can be bought is worth nothing to its audience, its winners or its sponsors. Protecting the integrity is what makes the reach valuable in the first place.",
+        "The result is a flywheel the portfolio owns. A national audience watches founders succeed on the group's own infrastructure, and that audience becomes the warmest possible introduction for the platforms underneath — KODA, BitriPay, VERYX, 3JN Travel, StudYear and MarketWar OS reach people already primed to trust them. Sponsors get authenticated national reach; contestants get infrastructure; the group gets the most credible brand-authority engine in the market.",
+        "For anyone weighing distribution, the lesson is the one incumbents learn last: you can rent attention forever, or you can own the channel that earns it. X-Execute is the group choosing to own it.",
+      ],
+      fr: [
+        "L'acquisition payante loue l'attention à l'impression, et le loyer augmente chaque année. Vous achetez un clic, le clic vous oublie, et la confiance n'est jamais venue avec la transaction. Pour un portefeuille qui lance plateforme après plateforme, louer l'attention une campagne à la fois est une taxe qui s'accumule dans le mauvais sens.",
+        "Nseya X-Execute est l'alternative : une plateforme d'entrepreneuriat télévisée propulsée par l'IA où les candidats construisent de vraies ventures sur une vraie infrastructure, en direct, devant un public national. C'est trois choses à la fois — une propriété média, un vivier de talents et un canal de distribution pour tout le portefeuille. L'argument unique, c'est le type d'attention qu'elle produit. Une émission crédible ne loue pas l'attention ; elle la gagne, et l'attention gagnée porte une confiance qu'une bannière ne portera jamais.",
+        "Cette crédibilité est construite, pas espérée. Sept lignes rouges éditoriales protègent le programme de l'influence des sponsors et de l'extérieur, et elles sont traitées comme l'actif plutôt que comme une décoration — car une compétition qui peut s'acheter ne vaut rien pour son public, ses gagnants ou ses sponsors. Protéger l'intégrité est ce qui rend la portée précieuse en premier lieu.",
+        "Le résultat est un cercle vertueux que le portefeuille possède. Un public national regarde des fondateurs réussir sur l'infrastructure du groupe, et ce public devient l'introduction la plus chaleureuse possible pour les plateformes en dessous — KODA, BitriPay, VERYX, 3JN Travel, StudYear et MarketWar OS atteignent des gens déjà prêts à leur faire confiance. Les sponsors obtiennent une audience nationale authentifiée ; les candidats obtiennent l'infrastructure ; le groupe obtient le moteur d'autorité de marque le plus crédible du marché.",
+        "Pour quiconque pèse la distribution, la leçon est celle que les acteurs en place apprennent en dernier : vous pouvez louer l'attention pour toujours, ou vous pouvez posséder le canal qui la gagne. X-Execute, c'est le groupe qui choisit de le posséder.",
+      ],
+    },
+    keywords: [
+      "TV customer acquisition", "media distribution strategy", "brand authority marketing", "earned media vs paid ads",
+      "entrepreneurship TV show", "owned distribution channel", "Nseya X-Execute", "customer acquisition Africa",
+    ],
+    relatedPlatformSlugs: ["nseya-x-execute", "veryx", "koda"],
+    author: "group",
+    faq: [
+      {
+        q: { en: "What is Nseya X-Execute?", fr: "Qu'est-ce que Nseya X-Execute ?" },
+        a: {
+          en: "A televised, AI-powered entrepreneurship platform where contestants build real ventures on real infrastructure in front of a national audience. It works simultaneously as a media property, a talent pipeline and a distribution channel for the whole portfolio.",
+          fr: "Une plateforme d'entrepreneuriat télévisée propulsée par l'IA où les candidats construisent de vraies ventures sur une vraie infrastructure devant un public national. Elle fonctionne à la fois comme propriété média, vivier de talents et canal de distribution pour tout le portefeuille.",
+        },
+      },
+      {
+        q: { en: "Why is a TV show better than paid ads for acquisition?", fr: "Pourquoi une émission TV vaut-elle mieux que la pub pour l'acquisition ?" },
+        a: {
+          en: "Paid ads rent attention by the impression and carry no trust; a credible programme earns attention and the trust that comes with it. That earned trust is the warmest possible introduction for platforms like KODA, BitriPay and VERYX, and the group owns the channel instead of renting it.",
+          fr: "La pub loue l'attention à l'impression et ne porte aucune confiance ; une émission crédible gagne l'attention et la confiance qui l'accompagne. Cette confiance gagnée est l'introduction la plus chaleureuse possible pour des plateformes comme KODA, BitriPay et VERYX, et le groupe possède le canal au lieu de le louer.",
+        },
+      },
+      {
+        q: { en: "What protects the show's credibility?", fr: "Qu'est-ce qui protège la crédibilité de l'émission ?" },
+        a: {
+          en: "Seven editorial red lines protect the programme from sponsor and external influence. They are treated as the core asset, because a competition that can be bought is worth nothing to its audience, its winners or its sponsors.",
+          fr: "Sept lignes rouges éditoriales protègent le programme de l'influence des sponsors et de l'extérieur. Elles sont traitées comme l'actif central, car une compétition qui peut s'acheter ne vaut rien pour son public, ses gagnants ou ses sponsors.",
+        },
+      },
+    ],
+  },
+  {
+    slug: "venture-factory-weeks-not-quarters",
+    date: "2026-10-17",
+    category: { en: "Strategy", fr: "Stratégie" },
+    title: {
+      en: "The factory: a production-ready venture in weeks, not quarters",
+      fr: "L'usine : une venture prête en semaines, pas en trimestres",
+    },
+    excerpt: {
+      en: "A studio starts companies; a factory ships them. A shared blueprint, agent registry and event-sourced backbone make the next venture's marginal cost near zero.",
+      fr: "Un studio crée des entreprises ; une usine les livre. Un plan partagé, un registre d'agents et une ossature event-sourced rendent le coût marginal quasi nul.",
+    },
+    body: {
+      en: [
+        "A holding company owns assets. A venture studio starts companies. Groupe Nseya does something structurally different: it runs a factory whose output is production-ready platforms. The distinction is not branding — it is where the economics come from, and it is the reason the portfolio can move at a speed that looks implausible from the outside.",
+        "The unique selling point is the marginal cost of the next venture. A new platform reaches production specification in weeks rather than quarters, because the hard, generic parts already exist and are shared: a master specification framework, a registry of reusable AI agents, and an event-sourced backbone that records everything the system does. A new venture inherits the blueprint instead of rediscovering it, so the team spends its time on what is genuinely new about the product and almost none on what every product needs.",
+        "That is why the portfolio can credibly hold ventures as different as Scan & Go RDC, Movie Empire OS, TradeNerve AI and Niche Finder without being a scatter of unrelated bets. They look different on the surface and share a spine underneath. The marginal cost of the next blueprint is close to zero, so breadth stops being a dilution of focus and becomes a compounding return on the same core investment.",
+        "The factory does not work alone. It sits on the same shared components every venture rides: the BitriPay payment rail carries the money, the ACU meter carries the pricing, and VERYX-style event sourcing carries the audit trail. Build those once, correctly, and each launch compounds on infrastructure the group already owns rather than paying to rebuild it.",
+        "For an investor or a partner the implication is the honest one: this is not ambition dressed up as strategy, it is arithmetic. Speed and reuse are the moat. An incumbent that rebuilds from scratch for every new product cannot match the cost curve of a group whose next venture is mostly already built.",
+      ],
+      fr: [
+        "Une holding possède des actifs. Un studio de ventures crée des entreprises. Le Groupe Nseya fait quelque chose de structurellement différent : il exploite une usine dont la production est constituée de plateformes prêtes pour la production. La distinction n'est pas une question d'image — c'est d'où vient l'économie, et c'est la raison pour laquelle le portefeuille peut avancer à une vitesse qui paraît invraisemblable de l'extérieur.",
+        "L'argument unique, c'est le coût marginal de la venture suivante. Une nouvelle plateforme atteint la spécification de production en semaines plutôt qu'en trimestres, parce que les parties difficiles et génériques existent déjà et sont partagées : un cadre de spécification maître, un registre d'agents IA réutilisables, et une ossature event-sourced qui enregistre tout ce que le système fait. Une nouvelle venture hérite du plan au lieu de le redécouvrir, de sorte que l'équipe passe son temps sur ce qui est réellement nouveau dans le produit et presque rien sur ce dont chaque produit a besoin.",
+        "C'est pourquoi le portefeuille peut crédiblement porter des ventures aussi différentes que Scan & Go RDC, Movie Empire OS, TradeNerve AI et Niche Finder sans être une dispersion de paris sans lien. Elles paraissent différentes en surface et partagent une colonne vertébrale en dessous. Le coût marginal du plan suivant est proche de zéro, de sorte que l'étendue cesse d'être une dilution de la concentration et devient un rendement cumulé sur le même investissement de base.",
+        "L'usine ne fonctionne pas seule. Elle repose sur les mêmes composants partagés sur lesquels roule chaque venture : le rail de paiement BitriPay porte l'argent, le compteur ACU porte la tarification, et l'event sourcing à la VERYX porte la piste d'audit. Construisez-les une fois, correctement, et chaque lancement se cumule sur une infrastructure que le groupe possède déjà au lieu de payer pour la reconstruire.",
+        "Pour un investisseur ou un partenaire, l'implication est l'honnête : ce n'est pas de l'ambition déguisée en stratégie, c'est de l'arithmétique. La vitesse et la réutilisation sont la barrière. Un acteur en place qui reconstruit de zéro pour chaque nouveau produit ne peut pas égaler la courbe de coûts d'un groupe dont la venture suivante est déjà en grande partie construite.",
+      ],
+    },
+    keywords: [
+      "venture studio vs venture factory", "platform reuse", "shared architecture", "event sourcing",
+      "rapid product development", "startup portfolio strategy", "venture factory", "Groupe Nseya",
+    ],
+    relatedPlatformSlugs: ["veryx", "bitripay", "niche-finder"],
+    author: "group",
+    faq: [
+      {
+        q: { en: "How can new ventures reach production so quickly?", fr: "Comment les nouvelles ventures atteignent-elles la production si vite ?" },
+        a: {
+          en: "Because the generic, hard parts are already built and shared: a master specification framework, a registry of reusable AI agents and an event-sourced backbone. A new venture inherits the blueprint rather than rediscovering it, so it reaches production specification in weeks instead of quarters.",
+          fr: "Parce que les parties génériques et difficiles sont déjà construites et partagées : un cadre de spécification maître, un registre d'agents IA réutilisables et une ossature event-sourced. Une nouvelle venture hérite du plan au lieu de le redécouvrir, et atteint donc la spécification de production en semaines plutôt qu'en trimestres.",
+        },
+      },
+      {
+        q: { en: "What do all the ventures share?", fr: "Que partagent toutes les ventures ?" },
+        a: {
+          en: "The same spine: the BitriPay payment rail for money, ACU billing for pricing, a shared agent architecture for building, and VERYX-style event sourcing for the audit trail. Build those once and every venture inherits them.",
+          fr: "La même colonne vertébrale : le rail de paiement BitriPay pour l'argent, la facturation ACU pour la tarification, une architecture d'agents partagée pour construire, et l'event sourcing à la VERYX pour la piste d'audit. Construisez-les une fois et chaque venture en hérite.",
+        },
+      },
+      {
+        q: { en: "Isn't such a broad portfolio unfocused?", fr: "Un portefeuille aussi large n'est-il pas dispersé ?" },
+        a: {
+          en: "No, because breadth sits on a shared spine. Ventures as different as Scan & Go RDC, Movie Empire OS, TradeNerve AI and Niche Finder look different on top but reuse the same core, so the marginal cost of the next one is near zero and breadth compounds the core investment instead of diluting it.",
+          fr: "Non, parce que l'étendue repose sur une colonne vertébrale partagée. Des ventures aussi différentes que Scan & Go RDC, Movie Empire OS, TradeNerve AI et Niche Finder paraissent différentes au-dessus mais réutilisent le même cœur, de sorte que le coût marginal de la suivante est quasi nul et que l'étendue cumule l'investissement de base au lieu de le diluer.",
+        },
+      },
+    ],
+  },
+  {
     slug: "ai-agents-run-the-business",
     date: "2026-09-10",
     category: { en: "AI Agents", fr: "Agents IA" },

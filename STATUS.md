@@ -59,9 +59,15 @@ Generated from: `src/content/platforms.ts`, `src/content/articles.ts`
 | 3JN Fund | internal profile | `/platforms/3jn-fund` |
 | NZELA-OS | internal profile | `/platforms/nzela-os` |
 
-## Insights articles: 24 (× EN + FR pages)
+## Insights articles: 30 (× EN + FR pages)
 | Date | Category | Slug |
 |---|---|---|
+| 2026-10-22 | Payments | `/news/bitripay-payment-rail` |
+| 2026-10-21 | Pricing | `/news/acu-usage-based-billing` |
+| 2026-10-20 | Commerce | `/news/whatsapp-native-commerce` |
+| 2026-10-19 | AI | `/news/voice-first-african-languages` |
+| 2026-10-18 | Distribution | `/news/television-distribution-engine` |
+| 2026-10-17 | Strategy | `/news/venture-factory-weeks-not-quarters` |
 | 2026-09-10 | AI Agents | `/news/ai-agents-run-the-business` |
 | 2026-07-28 | Thesis | `/news/next-billion-users` |
 | 2026-07-21 | Strategy | `/news/one-shared-spine` |

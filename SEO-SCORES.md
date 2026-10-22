@@ -2,15 +2,15 @@
 > Regenerate with `npm run seo` (server on :3100). Do not edit by hand —
 > this file is derived from the HTML the site actually serves.
 
-Audited: **154 pages** against 12 on-page checks (title, description, H1, canonical, hreflang, Open Graph, Twitter card, JSON-LD, lang, internal links, image alts).
+Audited: **166 pages** against 12 on-page checks (title, description, H1, canonical, hreflang, Open Graph, Twitter card, JSON-LD, lang, internal links, image alts).
 
 ## Scores
 | Group | Pages | Average /100 |
 |---|---|---|
 | Static pages | 24 | 99.6 |
 | Platform profiles | 82 | 99.3 |
-| Articles | 48 | 91.0 |
-| **All** | **154** | **96.8** |
+| Articles | 60 | 92.8 |
+| **All** | **166** | **97.0** |
 
 Minimum page score: **80/100** · Pages below 100: **45**
 
@@ -66,27 +66,33 @@ Minimum page score: **80/100** · Pages below 100: **45**
 ## Article word counts (thin-content watch, < 300 words flagged)
 | Article (EN) | Words |
 |---|---|
-| `/en/news/ai-agents-run-the-business` | 1448 |
-| `/en/news/next-billion-users` | 808 |
-| `/en/news/one-shared-spine` | 783 |
-| `/en/news/governance-is-the-product` | 766 |
-| `/en/news/diaspora-corridor-economy` | 768 |
-| `/en/news/london-kinshasa-flights-guide` | 832 |
-| `/en/news/verify-mobile-money-payment` | 927 |
-| `/en/news/food-delivery-kinshasa` | 878 |
-| `/en/news/marketwar-ai-marketing-tools` | 812 |
-| `/en/news/veryx-audit-trail-governance` | 782 |
-| `/en/news/studyear-personalisation-engine` | 789 |
-| `/en/news/koda-three-doors` | 884 |
-| `/en/news/axionos-escrow-hiring-builders` | 780 |
-| `/en/news/3jn-travel-instalments-seat-holding` | 760 |
-| `/en/news/joshrix-five-layers` | 735 |
-| `/en/news/jessie-os-age-bands` | 730 |
-| `/en/news/tunakula-restaurant-partners` | 741 |
-| `/en/news/niche-finder-venture-briefs` | 725 |
-| `/en/news/openn-job-cross-border-hiring` | 714 |
-| `/en/news/virvoo-value-sports-gear` | 681 |
-| `/en/news/envoyer-argent-rdc-vrai-cout` | 985 |
-| `/en/news/rakapay-transport-revenue` | 741 |
-| `/en/news/legai-legal-capacity` | 747 |
-| `/en/news/alphaafrican-diaspora-investing` | 748 |
+| `/en/news/bitripay-payment-rail` | 1010 |
+| `/en/news/acu-usage-based-billing` | 995 |
+| `/en/news/whatsapp-native-commerce` | 968 |
+| `/en/news/voice-first-african-languages` | 948 |
+| `/en/news/television-distribution-engine` | 930 |
+| `/en/news/venture-factory-weeks-not-quarters` | 961 |
+| `/en/news/ai-agents-run-the-business` | 1421 |
+| `/en/news/next-billion-users` | 787 |
+| `/en/news/one-shared-spine` | 773 |
+| `/en/news/governance-is-the-product` | 748 |
+| `/en/news/diaspora-corridor-economy` | 750 |
+| `/en/news/london-kinshasa-flights-guide` | 814 |
+| `/en/news/verify-mobile-money-payment` | 909 |
+| `/en/news/food-delivery-kinshasa` | 860 |
+| `/en/news/marketwar-ai-marketing-tools` | 794 |
+| `/en/news/veryx-audit-trail-governance` | 764 |
+| `/en/news/studyear-personalisation-engine` | 771 |
+| `/en/news/koda-three-doors` | 866 |
+| `/en/news/axionos-escrow-hiring-builders` | 762 |
+| `/en/news/3jn-travel-instalments-seat-holding` | 742 |
+| `/en/news/joshrix-five-layers` | 717 |
+| `/en/news/jessie-os-age-bands` | 712 |
+| `/en/news/tunakula-restaurant-partners` | 723 |
+| `/en/news/niche-finder-venture-briefs` | 707 |
+| `/en/news/openn-job-cross-border-hiring` | 696 |
+| `/en/news/virvoo-value-sports-gear` | 663 |
+| `/en/news/envoyer-argent-rdc-vrai-cout` | 967 |
+| `/en/news/rakapay-transport-revenue` | 723 |
+| `/en/news/legai-legal-capacity` | 729 |
+| `/en/news/alphaafrican-diaspora-investing` | 730 |
