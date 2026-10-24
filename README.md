@@ -28,8 +28,9 @@ Production build: `npm run build && npm start`.
 axe WCAG 2.2 AA): start the production server on port 3100, then
 `npm run test:e2e` (needs a Chromium binary via `CHROME_PATH`).
 
-A **zero-dependency visual preview** lives at [`preview/index.html`](preview/index.html) —
-open it directly in a browser, no build required.
+The design system is defined in one authoritative place — the Tailwind theme
+tokens in [`src/app/globals.css`](src/app/globals.css). Run the site (`npm run dev`)
+to see it live; there is no separate preview file to keep in sync.
 
 ## Environment variables
 

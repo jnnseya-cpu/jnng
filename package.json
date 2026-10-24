@@ -2,7 +2,7 @@
   "name": "groupe-nseya-website",
   "version": "1.0.0",
   "private": true,
-  "description": "Groupe Nseya \u2014 premium corporate website (Next.js App Router, Tailwind CSS, Motion for React)",
+  "description": "Groupe Nseya — premium corporate website (Next.js App Router, Tailwind CSS, Motion for React)",
   "scripts": {
     "dev": "next dev",
     "build": "next build",
@@ -18,10 +18,10 @@
     "@vercel/analytics": "^2.0.1",
     "lucide-react": "^0.542.0",
     "motion": "^12.23.0",
-    "next": "^16.0.0",
+    "next": "^16.4.3",
     "react": "^19.2.0",
     "react-dom": "^19.2.0",
-    "zod": "^4.0.0"
+    "zod": "^4.6.7"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4.1.0",
@@ -32,5 +32,11 @@
     "playwright-core": "^1.62.1",
     "tailwindcss": "^4.1.0",
     "typescript": "^5.9.0"
+  },
+  "overrides": {
+    "source-map-js": "^1.2.2"
+  },
+  "engines": {
+    "node": ">=22.23.4"
   }
 }
