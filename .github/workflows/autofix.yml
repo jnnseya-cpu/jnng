@@ -1,0 +1,56 @@
+# Automated issue/bug fixing — the second half. Applies only SAFE fixes
+# (non-breaking dependency patches and de-duplication), then PROVES the result
+# still type-checks and builds before opening a PR. It never force-fixes
+# (`npm audit fix --force` has removed packages in this repo), never auto-merges,
+# and always leaves a human in the loop.
+name: Autofix
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 7 * * 1" # weekly, Monday 07:00 UTC
+
+permissions:
+  contents: read
+
+jobs:
+  autofix:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: write
+      pull-requests: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+      - run: npm ci
+      - name: Apply safe fixes only (no breaking major bumps)
+        run: |
+          npm audit fix || true
+          npm dedupe || true
+      - name: Prove the fixes still type-check and build
+        run: |
+          npm run typecheck
+          npm run build
+      - name: Open a PR only if something changed and it still builds
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if [ -z "$(git status --porcelain)" ]; then
+            echo "No safe fixes to apply."; exit 0
+          fi
+          branch="autofix/$(date -u +%Y%m%d-%H%M%S)"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -b "$branch"
+          git add -A
+          git commit -m "chore(autofix): verified safe dependency fixes"
+          git push -u origin "$branch"
+          gh pr create \
+            --base "${{ github.ref_name }}" \
+            --head "$branch" \
+            --title "Automated safe dependency fixes" \
+            --body "Applied \`npm audit fix\` (no --force) and \`npm dedupe\`. Verified: typecheck and build both pass in this run. Review before merge — this PR is not auto-merged."
