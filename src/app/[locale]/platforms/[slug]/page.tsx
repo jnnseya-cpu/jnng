@@ -6,7 +6,7 @@ import { getDictionary, isLocale, localePath, locales } from "@/lib/i18n";
 import type { Locale } from "@/types/content";
 import { getPlatform, platforms, relatedPlatforms } from "@/content/platforms";
 import { getSector } from "@/content/sectors";
-import { metaDescription } from "@/lib/seo";
+import { jsonLdHtml, metaDescription } from "@/lib/seo";
 import { Monogram } from "@/components/ui/monogram";
 import { StatusBadge } from "@/components/ui/status-badge";
 import { PlatformCard } from "@/components/platforms/platform-card";
@@ -225,7 +225,7 @@ export default async function PlatformDetailPage({
           </div>
         </div>
       </section>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLdHtml(breadcrumbJsonLd) }} />
     </>
   );
 }

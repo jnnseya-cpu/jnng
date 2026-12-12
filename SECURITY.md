@@ -30,6 +30,34 @@ Fixes are automated but never blind:
   they still type-check and build, and opens a PR for human review. Nothing is
   force-fixed and nothing is auto-merged.
 
+## Output encoding (XSS defense)
+
+All structured-data (`application/ld+json`) blocks are serialized through
+`jsonLdHtml()` in `src/lib/seo.ts`, which escapes `<`, `>` and `&` so content
+can never break out of its `<script>` element — this matters because
+`src/content/articles.ts` is an AI content drop-zone. The weekly newsletter
+builder (`scripts/newsletter-build.mjs`) HTML-escapes every content field and
+allows only `http(s)` URLs in links.
+
+## Known limitations (accepted risk, with rationale)
+
+We prefer honesty over a false "all clear":
+
+- **CSP uses `script-src 'unsafe-inline'`.** A statically-exported site served
+  from a CDN has no per-request layer to issue a nonce, and Next's hydration
+  bootstrap and the JSON-LD blocks are inline, so a strict nonce policy is not
+  practical without abandoning static export. The main inline-injection vector
+  (JSON-LD breakout) is instead closed by output encoding above; `'unsafe-inline'`
+  remains a defense-in-depth gap, not an open hole. Revisit if the app moves to
+  per-request rendering.
+- **GitHub Actions are pinned to version tags, not commit SHAs.** Pinning every
+  `uses:` to a full commit SHA is the stronger supply-chain posture (resolve
+  with `gh api repos/<owner>/<action>/commits/<tag> --jq .sha`, e.g.
+  `gh api repos/actions/checkout/commits/v4 --jq .sha`). Dependabot's
+  `github-actions` ecosystem is enabled to keep pins current. Blast radius is
+  bounded by least-privilege job permissions; the only write-privileged job is
+  Autofix.
+
 ## Reporting a vulnerability
 
 Please report suspected vulnerabilities privately, not in a public issue:

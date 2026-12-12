@@ -11,7 +11,7 @@ import { Reveal } from "@/components/motion/reveal";
 import { GoldButtonLink } from "@/components/ui/buttons";
 import { ViewCounter } from "@/components/analytics/view-counter";
 import { site } from "@/lib/site";
-import { metaDescription } from "@/lib/seo";
+import { jsonLdHtml, metaDescription } from "@/lib/seo";
 
 export function generateStaticParams() {
   return locales.flatMap((locale) => articles.map((a) => ({ locale, slug: a.slug })));
@@ -226,9 +226,9 @@ export default async function ArticlePage({
           </Reveal>
         </div>
       </article>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLdHtml(jsonLd) }} />
       {faqJsonLd ? (
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLdHtml(faqJsonLd) }} />
       ) : null}
     </>
   );

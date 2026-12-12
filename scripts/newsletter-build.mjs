@@ -97,12 +97,37 @@ const t = {
   },
 };
 
-const a = (href, text) => `<a href="${href}" style="color:${GOLD};text-decoration:underline;">${text}</a>`;
+// Output encoding for the broadcast email. Content fields (platform names,
+// taglines, article titles, websites) can originate from the AI content
+// pipeline, so every one is escaped before it reaches the HTML — otherwise a
+// field containing markup or a crafted href injects into every subscriber's
+// email. Email clients strip <script>, so the risk is phishing/markup
+// injection, not JS execution, but it is closed here regardless.
+const escapeHtml = (s) =>
+  String(s ?? "").replace(/[&<>"']/g, (c) =>
+    ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c],
+  );
+// Only http(s) links are allowed through; anything else (javascript:, data:,
+// a malformed value) collapses to the site root rather than becoming a link.
+const safeUrl = (u) => {
+  const s = String(u ?? "");
+  // Pass ESP merge tags through untouched, e.g. {{unsubscribe}}.
+  if (/^\{\{[\w-]+\}\}$/.test(s)) return s;
+  try {
+    const url = new URL(s);
+    return url.protocol === "https:" || url.protocol === "http:" ? url.href : SITE;
+  } catch {
+    return SITE;
+  }
+};
+
+const a = (href, text) =>
+  `<a href="${escapeHtml(safeUrl(href))}" style="color:${GOLD};text-decoration:underline;">${escapeHtml(text)}</a>`;
 
 function buildHtml(lang) {
   const L = t[lang];
   const caps = (featured.capabilities ?? []).slice(0, 4)
-    .map((c) => `<li style="margin:6px 0;color:${PAPER};font-size:14px;line-height:1.5;">${c[lang]}</li>`).join("");
+    .map((c) => `<li style="margin:6px 0;color:${PAPER};font-size:14px;line-height:1.5;">${escapeHtml(c[lang])}</li>`).join("");
   const arts = articles
     .map((ar) => `<p style="margin:10px 0;font-size:15px;line-height:1.5;">→ ${a(`${SITE}/${lang}/news/${ar.slug}`, ar.title[lang])}</p>`).join("");
   const strip = live
@@ -121,13 +146,13 @@ function buildHtml(lang) {
 
   <tr><td style="padding:28px 0 8px;"><span style="font-size:11px;letter-spacing:2px;color:${GOLD};">${L.featuredLabel}</span></td></tr>
   <tr><td style="background:${MIDNIGHT};border:1px solid rgba(201,165,92,.35);border-radius:12px;padding:24px;">
-    <h1 style="margin:0;font-size:24px;color:${PAPER};">${featured.name}</h1>
-    <p style="margin:8px 0 0;font-size:16px;color:${GOLD};font-style:italic;">${featured.tagline?.[lang] ?? ""}</p>
-    <p style="margin:14px 0 0;font-size:14px;line-height:1.6;color:${MUTED};">${featured.shortDescription?.[lang] ?? ""}</p>
+    <h1 style="margin:0;font-size:24px;color:${PAPER};">${escapeHtml(featured.name)}</h1>
+    <p style="margin:8px 0 0;font-size:16px;color:${GOLD};font-style:italic;">${escapeHtml(featured.tagline?.[lang])}</p>
+    <p style="margin:14px 0 0;font-size:14px;line-height:1.6;color:${MUTED};">${escapeHtml(featured.shortDescription?.[lang])}</p>
     <p style="margin:16px 0 4px;font-size:11px;letter-spacing:2px;color:${GOLD};">${L.capLabel}</p>
     <ul style="margin:0;padding-left:18px;">${caps}</ul>
     <p style="margin:20px 0 0;">
-      ${featured.website ? `<a href="${featured.website}" style="display:inline-block;background:${GOLD};color:${OBSIDIAN};font-weight:bold;font-size:14px;padding:10px 22px;border-radius:6px;text-decoration:none;">${L.visit}</a>&nbsp;&nbsp;` : ""}
+      ${featured.website ? `<a href="${escapeHtml(safeUrl(featured.website))}" style="display:inline-block;background:${GOLD};color:${OBSIDIAN};font-weight:bold;font-size:14px;padding:10px 22px;border-radius:6px;text-decoration:none;">${L.visit}</a>&nbsp;&nbsp;` : ""}
       ${a(`${SITE}/${lang}/platforms/${featured.slug}`, L.profile)}
     </p>
   </td></tr>

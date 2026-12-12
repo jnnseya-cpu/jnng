@@ -26,7 +26,16 @@ export function proxy(request: NextRequest) {
     // Persist the user-controlled selection.
     const active = pathname.split("/")[1];
     const response = NextResponse.next();
-    response.cookies.set("nseya-locale", active, { path: "/", maxAge: 60 * 60 * 24 * 365 });
+    // Non-sensitive locale preference, read only here on the server. Hardened
+    // anyway: httpOnly (no client JS needs it), secure (HTTPS only) and
+    // sameSite=lax so it is not sent on cross-site subrequests.
+    response.cookies.set("nseya-locale", active, {
+      path: "/",
+      maxAge: 60 * 60 * 24 * 365,
+      httpOnly: true,
+      secure: true,
+      sameSite: "lax",
+    });
     return response;
   }
 

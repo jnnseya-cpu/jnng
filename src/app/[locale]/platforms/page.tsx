@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { Suspense } from "react";
-import { metaDescription } from "@/lib/seo";
+import { jsonLdHtml, metaDescription } from "@/lib/seo";
 import { getDictionary, isLocale } from "@/lib/i18n";
 import type { Locale } from "@/types/content";
 import { platforms } from "@/content/platforms";
@@ -52,7 +52,7 @@ export default async function PlatformsPage({ params }: { params: Promise<{ loca
           </Suspense>
         </div>
       </section>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(itemListJsonLd) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLdHtml(itemListJsonLd) }} />
     </>
   );
 }

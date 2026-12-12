@@ -25,8 +25,12 @@ const endpointOrigins = [
   })
   .filter(Boolean);
 
-const goatOrigin = process.env.NEXT_PUBLIC_GOATCOUNTER_CODE
-  ? `https://${process.env.NEXT_PUBLIC_GOATCOUNTER_CODE}.goatcounter.com`
+// GoatCounter site code is spliced into the CSP below, so validate it first: a
+// value containing a space or ';' could otherwise inject CSP directives at
+// build time. A real code is a lowercase DNS label (letters, digits, hyphen).
+const goatCode = process.env.NEXT_PUBLIC_GOATCOUNTER_CODE ?? "";
+const goatOrigin = /^[a-z0-9-]{1,63}$/.test(goatCode)
+  ? `https://${goatCode}.goatcounter.com`
   : "";
 
 const csp = [

@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { existsSync } from "node:fs";
 import { join } from "node:path";
 import Image from "next/image";
-import { metaDescription } from "@/lib/seo";
+import { jsonLdHtml, metaDescription } from "@/lib/seo";
 import { getDictionary, isLocale, localePath } from "@/lib/i18n";
 import type { Locale } from "@/types/content";
 import { Reveal } from "@/components/motion/reveal";
@@ -121,7 +121,7 @@ export default async function FounderPage({ params }: { params: Promise<{ locale
           </div>
         </div>
       </section>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(personJsonLd) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLdHtml(personJsonLd) }} />
     </>
   );
 }

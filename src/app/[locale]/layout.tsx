@@ -3,7 +3,7 @@ import { Analytics } from "@vercel/analytics/next";
 import { Inter, Fraunces, IBM_Plex_Mono } from "next/font/google";
 import { notFound } from "next/navigation";
 import { getDictionary, isLocale, locales } from "@/lib/i18n";
-import { metaDescription } from "@/lib/seo";
+import { jsonLdHtml, metaDescription } from "@/lib/seo";
 import { site } from "@/lib/site";
 import { Header } from "@/components/layout/header";
 import { Footer } from "@/components/layout/footer";
@@ -130,7 +130,7 @@ export default async function LocaleLayout({
         <Header locale={locale} dict={dict} />
         <main id="main-content">{children}</main>
         <Footer locale={locale} dict={dict} />
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLdHtml(jsonLd) }} />
         {/* Cookieless, consent-free visitor analytics (activates once enabled
             in the Vercel dashboard). The script endpoint only exists on Vercel,
             so render it there only — local/self-hosted runs stay clean. */}
